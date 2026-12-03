@@ -16,10 +16,10 @@
 // Google's OAuth review links to the about, privacy and terms pages, and the
 // about page's heading has to match the app name exactly
 healthcheck([
-  { name: 'Page', url: '../', assets: true, contains: 'Goalie' },
-  { name: 'About page', url: '../about.html', assets: true, contains: 'Daily Tracking - Goalie and Miler Lite</h1>' },
-  { name: 'Privacy policy', url: '../privacy.html', contains: 'Privacy policy</h1>' },
-  { name: 'Terms', url: '../terms.html', contains: 'Terms of service</h1>' }
+  { name: 'Page', url: '/projects/goalie/', assets: true, contains: 'Goalie' },
+  { name: 'About page', url: '/projects/goalie/about.html', assets: true, contains: 'Daily Tracking - Goalie and Miler Lite</h1>' },
+  { name: 'Privacy policy', url: '/projects/goalie/privacy.html', contains: 'Privacy policy</h1>' },
+  { name: 'Terms', url: '/projects/goalie/terms.html', contains: 'Terms of service</h1>' }
 ]);
 </script>
 </body>
